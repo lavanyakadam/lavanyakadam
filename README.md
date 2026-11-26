@@ -12,9 +12,6 @@ I enjoy understanding how networks work, exploring security concepts, and buildi
 - Cybersecurity & Threat Investigation
 - Networking Protocols
 
-### 🛠️ Technologies & Tools
-
-
 <h3>🛠️ Languages & Technologies</h3>
 
 <p>
